@@ -223,9 +223,7 @@ This project is intended for academic and research purposes. You may modify and 
 
 **Mrs. Sanhita Manna**
 
-Assistant Professor  
-Department of Electronics and Communication Engineering  
-GITAM (Deemed to be University), Bengaluru
+
 
 **Research Interests**
 
